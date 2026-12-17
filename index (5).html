@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>digtech | شريكك للتحول الرقمي</title>
+<meta name="description" content="digtech شريكك للتحول الرقمي في الخرطوم. نواكب التحول الرقمي ونساعد مشروعك على النمو.">
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0A1B5E;--blue:#1F5BFF;--cyan:#12D6E4;--ink:#0B1437;--soft:#F3F7FF;--line:#DCE5FA}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:'Cairo',sans-serif;color:var(--ink);background:#fff}
+.grad{background:linear-gradient(135deg,var(--navy),var(--blue) 60%,var(--cyan))}
+.grad-text{background:linear-gradient(90deg,var(--blue),var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.75rem 1.6rem;border-radius:999px;font-weight:700;transition:.2s;cursor:pointer;border:2px solid transparent}
+.btn-main{background:linear-gradient(90deg,var(--blue),var(--cyan));color:#fff}
+.btn-main:hover{filter:brightness(1.08);transform:translateY(-2px)}
+.btn-line{border-color:rgba(255,255,255,.6);color:#fff}
+.btn-line:hover{background:rgba(255,255,255,.12)}
+.nav a.lnk{position:relative;font-weight:600;color:var(--navy)}
+.nav a.lnk:hover{color:var(--blue)}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;transition:.25s}
+.card:hover{border-color:var(--cyan);box-shadow:0 12px 30px -12px rgba(31,91,255,.35)}
+.ico{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;color:#fff;font-size:1.5rem}
+.hero{background:radial-gradient(circle at 20% 30%,rgba(18,214,228,.28),transparent 45%),linear-gradient(160deg,#07123F,var(--navy) 55%,#12338F)}
+.pix{position:absolute;background:var(--cyan);opacity:.7}
+.filter-btn{padding:.4rem 1.2rem;border-radius:999px;border:1px solid var(--line);font-weight:600;cursor:pointer;background:#fff;transition:.2s}
+.filter-btn.active{background:var(--blue);color:#fff;border-color:var(--blue)}
+.work.hide{display:none}
+input,textarea{width:100%;border:1px solid var(--line);border-radius:12px;padding:.8rem 1rem;font-family:inherit;outline:none;background:#fff}
+input:focus,textarea:focus{border-color:var(--blue);box-shadow:0 0 0 3px rgba(31,91,255,.15)}
+#menu{display:none}#menu.open{display:flex}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<!-- الهيدر -->
+<header class="fixed top-0 inset-x-0 z-50 bg-white/95 backdrop-blur border-b" style="border-color:var(--line)">
+  <div class="max-w-6xl mx-auto px-4 h-[72px] flex items-center justify-between gap-4">
+    <a href="#home" class="flex items-center gap-2"><img src="logo.png" alt="digtech" class="h-12 w-auto"></a>
+    <nav class="nav hidden lg:flex items-center gap-7">
+      <a class="lnk" href="#home">الرئيسية</a><a class="lnk" href="#about">من نحن</a>
+      <a class="lnk" href="#services">خدماتنا</a><a class="lnk" href="#works">أعمالنا</a>
+      <a class="lnk" href="#reviews">آراء العملاء</a><a class="lnk" href="#contact">اتصل بنا</a>
+    </nav>
+    <div class="flex items-center gap-2">
+      <a href="#contact" class="btn btn-main text-sm">تواصل معنا</a>
+      <button id="burger" class="lg:hidden text-2xl px-2" aria-label="القائمة">☰</button>
+    </div>
+  </div>
+  <div id="menu" class="nav lg:hidden flex-col gap-1 px-4 pb-3 bg-white border-t" style="border-color:var(--line)">
+    <a class="lnk py-2" href="#home">الرئيسية</a><a class="lnk py-2" href="#about">من نحن</a>
+    <a class="lnk py-2" href="#services">خدماتنا</a><a class="lnk py-2" href="#works">أعمالنا</a>
+    <a class="lnk py-2" href="#reviews">آراء العملاء</a><a class="lnk py-2" href="#contact">اتصل بنا</a>
+  </div>
+</header>
+
+<!-- البانر -->
+<section id="home" class="hero relative overflow-hidden pt-[72px] text-white">
+  <span class="pix" style="width:26px;height:26px;top:140px;left:8%"></span>
+  <span class="pix" style="width:14px;height:14px;top:185px;left:11%"></span>
+  <span class="pix" style="width:9px;height:9px;top:215px;left:7%"></span>
+  <div class="max-w-6xl mx-auto px-4 py-20 md:py-28 grid md:grid-cols-2 gap-10 items-center">
+    <div>
+      <span class="inline-block text-sm px-4 py-1 rounded-full border border-white/30 mb-5">شريكك للتحول الرقمي</span>
+      <h1 class="text-4xl md:text-5xl font-black leading-tight">نواكب <span class="grad-text">التحول الرقمي</span><br>وننمّي مشروعك</h1>
+      <p class="mt-5 text-white/80 text-lg leading-8 max-w-md">في digtech نرافق شركتك خطوة بخطوة، من الفكرة إلى حضور رقمي يعمل ويحقق نتائج.</p>
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a href="#contact" class="btn btn-main">تواصل معنا</a>
+        <a href="#services" class="btn btn-line">استكشف خدماتنا</a>
+      </div>
+    </div>
+    <div class="flex justify-center">
+      <div class="relative w-72 h-72 md:w-96 md:h-96">
+        <div class="absolute inset-0 rounded-full" style="background:radial-gradient(circle,rgba(18,214,228,.35),transparent 65%)"></div>
+        <svg viewBox="0 0 200 200" class="relative w-full h-full" fill="none" stroke="#12D6E4" stroke-width="1.4">
+          <circle cx="100" cy="100" r="80" opacity=".4"/><circle cx="100" cy="100" r="55" opacity=".6"/>
+          <path d="M30 140 L80 95 L120 110 L170 50" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+          <path d="M150 50 H170 V70" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+          <g fill="#12D6E4"><circle cx="30" cy="140" r="5"/><circle cx="80" cy="95" r="5"/><circle cx="120" cy="110" r="5"/><circle cx="170" cy="50" r="5"/></g>
+          <path d="M80 95 V40 M120 110 V160 M30 140 H70" opacity=".5"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- شركاء النجاح -->
+<section class="py-10 border-b" style="background:var(--soft);border-color:var(--line)">
+  <div class="max-w-6xl mx-auto px-4 text-center">
+    <p class="font-bold mb-6" style="color:var(--navy)">شركاء النجاح</p>
+    <div class="grid grid-cols-3 md:grid-cols-6 gap-4 items-center">
+      <!-- استبدل هذه الأشكال بشعارات شركائك -->
+      <div class="h-14 rounded-xl bg-white border grid place-items-center font-black text-slate-400" style="border-color:var(--line)">شريك 1</div>
+      <div class="h-14 rounded-xl bg-white border grid place-items-center font-black text-slate-400" style="border-color:var(--line)">شريك 2</div>
+      <div class="h-14 rounded-xl bg-white border grid place-items-center font-black text-slate-400" style="border-color:var(--line)">شريك 3</div>
+      <div class="h-14 rounded-xl bg-white border grid place-items-center font-black text-slate-400" style="border-color:var(--line)">شريك 4</div>
+      <div class="h-14 rounded-xl bg-white border grid place-items-center font-black text-slate-400" style="border-color:var(--line)">شريك 5</div>
+      <div class="h-14 rounded-xl bg-white border grid place-items-center font-black text-slate-400" style="border-color:var(--line)">شريك 6</div>
+    </div>
+  </div>
+</section>
+
+<!-- من نحن -->
+<section id="about" class="py-20">
+  <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-2 gap-12 items-center">
+    <div class="grad rounded-3xl p-8 text-white shadow-xl order-2 md:order-1">
+      <div class="bg-white/10 rounded-2xl p-6 border border-white/20">
+        <p class="text-5xl font-black">60+</p>
+        <p class="mt-1 text-white/85">عميلاً نجحوا في تنمية مشاريعهم معنا</p>
+      </div>
+      <p class="mt-6 leading-8 text-white/90">نقف مع كل مشروع من بدايته حتى يصبح حضوره الرقمي مصدر نمو حقيقي.</p>
+    </div>
+    <div class="order-1 md:order-2">
+      <h2 class="text-3xl md:text-4xl font-black" style="color:var(--navy)">شريكك للتحول الرقمي</h2>
+      <p class="mt-4 text-slate-600 leading-8">digtech شركة مقرها الخرطوم شرق النيل، تواكب التحول الرقمي وتساعد الشركات والمشاريع على الانتقال إلى العمل الرقمي بخطوات واضحة وحلول مناسبة لحجم كل مشروع.</p>
+      <ul class="mt-6 space-y-3 font-semibold">
+        <li class="flex gap-3"><span class="grad ico !w-7 !h-7 !rounded-full text-sm">✓</span>حلول مصممة لأهداف مشروعك</li>
+        <li class="flex gap-3"><span class="grad ico !w-7 !h-7 !rounded-full text-sm">✓</span>التزام بالجودة وبمواعيد التسليم</li>
+        <li class="flex gap-3"><span class="grad ico !w-7 !h-7 !rounded-full text-sm">✓</span>دعم فني ومتابعة بعد الإطلاق</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- خدماتنا -->
+<section id="services" class="py-20" style="background:var(--soft)">
+  <div class="max-w-6xl mx-auto px-4">
+    <div class="text-center mb-12">
+      <h2 class="text-3xl md:text-4xl font-black" style="color:var(--navy)">خدماتنا</h2>
+      <p class="mt-3 text-slate-600">كل ما يحتاجه مشروعك لمواكبة التحول الرقمي</p>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="card p-6"><div class="ico grad">🌐</div><h3 class="mt-4 font-bold text-lg">تصميم المواقع</h3><p class="mt-2 text-slate-600 text-sm leading-7">مواقع سريعة وواضحة تعمل على الهاتف والكمبيوتر.</p></div>
+      <div class="card p-6"><div class="ico grad">📱</div><h3 class="mt-4 font-bold text-lg">تطوير التطبيقات</h3><p class="mt-2 text-slate-600 text-sm leading-7">تطبيقات أندرويد وiOS تخدم عملاءك وفريقك.</p></div>
+      <div class="card p-6"><div class="ico grad">📣</div><h3 class="mt-4 font-bold text-lg">التسويق الرقمي</h3><p class="mt-2 text-slate-600 text-sm leading-7">حملات تصل إلى جمهورك وتزيد المبيعات.</p></div>
+      <div class="card p-6"><div class="ico grad">🎨</div><h3 class="mt-4 font-bold text-lg">الهوية البصرية</h3><p class="mt-2 text-slate-600 text-sm leading-7">شعار وألوان وتصاميم تعكس شخصية علامتك.</p></div>
+      <div class="card p-6"><div class="ico grad">⚙️</div><h3 class="mt-4 font-bold text-lg">الأنظمة والأتمتة</h3><p class="mt-2 text-slate-600 text-sm leading-7">أنظمة تنظّم عملك وتوفّر وقتك وتقلل الأخطاء.</p></div>
+      <div class="card p-6"><div class="ico grad">💡</div><h3 class="mt-4 font-bold text-lg">الاستشارات الرقمية</h3><p class="mt-2 text-slate-600 text-sm leading-7">خطة واضحة لنقل مشروعك إلى العمل الرقمي.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- الإحصائيات -->
+<section class="hero text-white py-14">
+  <div class="max-w-6xl mx-auto px-4 grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
+    <div class="bg-white/10 border border-white/15 rounded-2xl p-6"><p class="text-4xl font-black grad-text"><span data-count="60">0</span>+</p><p class="mt-1 text-white/80 text-sm">عميلاً ناجحاً</p></div>
+    <div class="bg-white/10 border border-white/15 rounded-2xl p-6"><p class="text-4xl font-black grad-text"><span data-count="6">0</span></p><p class="mt-1 text-white/80 text-sm">خدمات متكاملة</p></div>
+    <div class="bg-white/10 border border-white/15 rounded-2xl p-6"><p class="text-4xl font-black grad-text"><span data-count="100">0</span>%</p><p class="mt-1 text-white/80 text-sm">التزام بالتسليم</p></div>
+    <div class="bg-white/10 border border-white/15 rounded-2xl p-6"><p class="text-4xl font-black grad-text">24/7</p><p class="mt-1 text-white/80 text-sm">دعم فني</p></div>
+  </div>
+</section>
+
+<!-- أحدث الأعمال -->
+<section id="works" class="py-20">
+  <div class="max-w-6xl mx-auto px-4">
+    <div class="text-center mb-8">
+      <h2 class="text-3xl md:text-4xl font-black" style="color:var(--navy)">أحدث أعمالنا</h2>
+      <p class="mt-3 text-slate-600">نماذج من مشاريع نفخر بإنجازها</p>
+    </div>
+    <div class="flex flex-wrap justify-center gap-2 mb-10" id="filters">
+      <button class="filter-btn active" data-f="all">الكل</button>
+      <button class="filter-btn" data-f="web">مواقع إلكترونية</button>
+      <button class="filter-btn" data-f="app">تطبيقات</button>
+      <button class="filter-btn" data-f="brand">هوية بصرية</button>
+      <button class="filter-btn" data-f="mkt">تسويق</button>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <!-- غيّر العناوين وأضف صورك داخل div.thumb -->
+      <article class="work card overflow-hidden" data-c="web"><div class="thumb grad h-44 grid place-items-center text-white text-5xl">🌐</div><div class="p-5"><span class="text-xs font-bold" style="color:var(--blue)">مواقع إلكترونية</span><h3 class="font-bold mt-1">موقع شركة تجارية</h3></div></article>
+      <article class="work card overflow-hidden" data-c="app"><div class="thumb grad h-44 grid place-items-center text-white text-5xl">📱</div><div class="p-5"><span class="text-xs font-bold" style="color:var(--blue)">تطبيقات</span><h3 class="font-bold mt-1">تطبيق طلبات وتوصيل</h3></div></article>
+      <article class="work card overflow-hidden" data-c="brand"><div class="thumb grad h-44 grid place-items-center text-white text-5xl">🎨</div><div class="p-5"><span class="text-xs font-bold" style="color:var(--blue)">هوية بصرية</span><h3 class="font-bold mt-1">هوية متجر تجزئة</h3></div></article>
+      <article class="work card overflow-hidden" data-c="mkt"><div class="thumb grad h-44 grid place-items-center text-white text-5xl">📣</div><div class="p-5"><span class="text-xs font-bold" style="color:var(--blue)">تسويق</span><h3 class="font-bold mt-1">حملة إعلانية لمطعم</h3></div></article>
+      <article class="work card overflow-hidden" data-c="web"><div class="thumb grad h-44 grid place-items-center text-white text-5xl">🛒</div><div class="p-5"><span class="text-xs font-bold" style="color:var(--blue)">مواقع إلكترونية</span><h3 class="font-bold mt-1">متجر إلكتروني</h3></div></article>
+      <article class="work card overflow-hidden" data-c="app"><div class="thumb grad h-44 grid place-items-center text-white text-5xl">📊</div><div class="p-5"><span class="text-xs font-bold" style="color:var(--blue)">تطبيقات</span><h3 class="font-bold mt-1">نظام إدارة مبيعات</h3></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- آراء العملاء -->
+<section id="reviews" class="py-20" style="background:var(--soft)">
+  <div class="max-w-6xl mx-auto px-4">
+    <div class="text-center mb-12">
+      <h2 class="text-3xl md:text-4xl font-black" style="color:var(--navy)">آراء عملائنا</h2>
+      <p class="mt-3 text-slate-600">ماذا يقول شركاؤنا عن تجربة العمل معنا</p>
+    </div>
+    <div class="grid md:grid-cols-3 gap-5">
+      <!-- استبدل الآراء والأسماء بآراء عملائك الحقيقيين -->
+      <div class="card p-6"><p class="text-4xl grad-text font-black leading-none">“</p><p class="text-slate-600 leading-8 text-sm">ساعدنا فريق digtech في نقل عملنا إلى الإنترنت بسرعة، والتواصل معهم كان سهلاً وواضحاً.</p><div class="mt-4 text-amber-400">★★★★★</div><p class="font-bold mt-1">اسم العميل</p><p class="text-xs text-slate-500">الوظيفة، الشركة</p></div>
+      <div class="card p-6"><p class="text-4xl grad-text font-black leading-none">“</p><p class="text-slate-600 leading-8 text-sm">التزموا بموعد التسليم، والموقع الجديد زاد عدد العملاء الذين يتواصلون معنا.</p><div class="mt-4 text-amber-400">★★★★★</div><p class="font-bold mt-1">اسم العميل</p><p class="text-xs text-slate-500">الوظيفة، الشركة</p></div>
+      <div class="card p-6"><p class="text-4xl grad-text font-black leading-none">“</p><p class="text-slate-600 leading-8 text-sm">شريك حقيقي يهتم بنجاح المشروع، وما زال يتابع معنا بعد التسليم.</p><div class="mt-4 text-amber-400">★★★★★</div><p class="font-bold mt-1">اسم العميل</p><p class="text-xs text-slate-500">الوظيفة، الشركة</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- التواصل -->
+<section id="contact" class="py-20">
+  <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-2 gap-10">
+    <div>
+      <h2 class="text-3xl md:text-4xl font-black" style="color:var(--navy)">تواصل معنا</h2>
+      <p class="mt-3 text-slate-600 leading-8">أخبرنا عن مشروعك وسنرد عليك عبر واتساب.</p>
+      <div class="mt-6 space-y-4 font-semibold">
+        <a href="tel:0908628091" class="flex items-center gap-3"><span class="ico grad !w-11 !h-11 text-lg">📞</span><span dir="ltr">0908628091</span></a>
+        <a href="https://wa.me/249908628091" target="_blank" rel="noopener" class="flex items-center gap-3"><span class="ico grad !w-11 !h-11 text-lg">💬</span>واتساب مباشر</a>
+        <div class="flex items-center gap-3"><span class="ico grad !w-11 !h-11 text-lg">📍</span>الخرطوم، شرق النيل</div>
+      </div>
+    </div>
+    <form id="form" class="card p-6 space-y-4">
+      <input id="n" type="text" placeholder="الاسم" required>
+      <input id="p" type="tel" placeholder="رقم الهاتف" required>
+      <textarea id="m" rows="4" placeholder="اكتب رسالتك" required></textarea>
+      <button type="submit" class="btn btn-main w-full justify-center">أرسل عبر واتساب</button>
+    </form>
+  </div>
+</section>
+
+<!-- الفوتر -->
+<footer class="hero text-white pt-12 pb-6">
+  <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-3 gap-8">
+    <div>
+      <div class="bg-white rounded-xl inline-block p-2"><img src="logo.png" alt="digtech" class="h-14 w-auto"></div>
+      <p class="mt-4 text-white/75 text-sm leading-7">digtech، شريكك للتحول الرقمي.</p>
+    </div>
+    <div>
+      <h4 class="font-bold mb-3">روابط سريعة</h4>
+      <ul class="space-y-2 text-white/75 text-sm">
+        <li><a href="#home">الرئيسية</a></li><li><a href="#about">من نحن</a></li><li><a href="#services">خدماتنا</a></li><li><a href="#works">أعمالنا</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="font-bold mb-3">اتصل بنا</h4>
+      <ul class="space-y-2 text-white/75 text-sm">
+        <li dir="ltr" class="text-right">0908628091</li><li>الخرطوم، شرق النيل</li>
+      </ul>
+      <a href="https://wa.me/249908628091" target="_blank" rel="noopener" class="btn btn-main mt-4 text-sm">واتساب</a>
+    </div>
+  </div>
+  <p class="text-center text-white/50 text-xs mt-10 border-t border-white/10 pt-5">© 2026 digtech. جميع الحقوق محفوظة.</p>
+</footer>
+
+<script>
+// قائمة الجوال
+const menu=document.getElementById('menu');
+document.getElementById('burger').onclick=()=>menu.classList.toggle('open');
+menu.querySelectorAll('a').forEach(a=>a.onclick=()=>menu.classList.remove('open'));
+// فلتر الأعمال
+document.querySelectorAll('.filter-btn').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('.filter-btn').forEach(x=>x.classList.remove('active'));
+  b.classList.add('active');
+  document.querySelectorAll('.work').forEach(w=>w.classList.toggle('hide',b.dataset.f!=='all'&&w.dataset.c!==b.dataset.f));
+});
+// عدّاد الأرقام
+const io=new IntersectionObserver(es=>es.forEach(e=>{
+  if(!e.isIntersecting)return;io.unobserve(e.target);
+  const t=+e.target.dataset.count;let i=0;const s=Math.max(1,Math.ceil(t/40));
+  const k=setInterval(()=>{i=Math.min(t,i+s);e.target.textContent=i;if(i>=t)clearInterval(k)},30);
+}),{threshold:.6});
+document.querySelectorAll('[data-count]').forEach(el=>io.observe(el));
+// نموذج التواصل إلى واتساب
+document.getElementById('form').onsubmit=e=>{
+  e.preventDefault();
+  const t=`الاسم: ${n.value}\nالهاتف: ${p.value}\nالرسالة: ${m.value}`;
+  window.open('https://wa.me/249908628091?text='+encodeURIComponent(t),'_blank');
+};
+</script>
+</body>
+</html>
